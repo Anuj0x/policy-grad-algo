@@ -1,4 +1,3 @@
-# RLForge
 
 A modern, unified, and extensible reinforcement learning framework built on JAX. RLForge consolidates state-of-the-art policy gradient algorithms into a clean, maintainable codebase designed for both research and production use.
 
@@ -182,3 +181,4 @@ Expert in:
 - DevOps, Cloud & Cybersecurity
 - Quantum AI & Circuit Design
 - Web Development Frameworks
+
